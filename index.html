@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gautam | Portfolio</title>
+  <link rel="icon" href="assets/images/profile.jpg" type="image/jpeg">
+  <!-- Modular CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/skills.css">
+  <link rel="stylesheet" href="css/resume.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <!-- Google Fonts Example -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-logo">
+      <img src="assets/images/profile.jpg" alt="Profile" class="nav-profile-img">
+      <span>Gautam Saxena</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home/About Me Section -->
+  <section id="home" class="section home-section">
+    <div class="home-content">
+      <img src="assets/images/profile.jpg" alt="Profile Image" class="profile-img">
+      <div class="home-text">
+        <h1>Hello, I'm Gautam Saxena</h1>
+        <p>
+          <!-- Short description about you -->
+          I am from Saharanpur. 
+          I am a student of B.Tech in Computer Science and Engineering at Graphic Era Hill University (Dehradun Campus).
+          I know programming in C, C++, Java and Python and I am enthusiastic about Machine Learning, Deep Learning and Generative AI 
+          where I have developed various projects.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- Skills Section -->
+<section id="skills" class="section skills-section">
+  <h2>Skills</h2>
+  <div class="skills-categories">
+    
+    <div class="skills-category">
+      <h3>Languages</h3>
+      <ul>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" /> C</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" /> C++</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+           Java</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" />
+           Python</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
+           SQL</li>
+      </ul>
+    </div>
+
+    <div class="skills-category">
+      <h3>Web Development</h3>
+      <ul>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
+           HTML5</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" />
+           CSS3</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+           JavaScript</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+          React</li>
+      </ul>
+    </div>
+
+    <div class="skills-category">
+      <h3>Core Concepts</h3>
+      <ul>
+        <li><img src="assets/dsa.svg" alt="DSA"> Data Structures & Algorithms</li>
+        <li><img src="assets/oop.svg" alt="OOP"> Object-Oriented Programming</li>
+        <li><img src="assets/os.svg" alt="OS"> Operating System</li>
+        <li><img src="assets/dbms.svg" alt="DBMS"> Database Management Systems</li>
+      </ul>
+    </div>
+
+    <div class="skills-category">
+      <h3>Machine Learning</h3>
+      <ul>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" />
+           TensorFlow</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original-wordmark.svg" />
+           Keras</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" />
+           scikit-learn</li>
+      </ul>
+    </div>
+
+    <div class="skills-category">
+      <h3>Tools</h3>
+      <ul>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+           VS Code</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+           Git</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+           GitHub</li>
+        <li>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" />
+           Jupyter Notebook</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <!-- Project Card Example (repeat for at least 3 projects) -->
+      <div class="project-card">
+  <div class="project-info">
+    <h3>Real-time Facial Expression Recognition</h3>
+    <p>Detects 7 emotions using CNN and Haar Cascade with 78% accuracy.</p>
+    <p><strong>Technologies:</strong> Python, OpenCV, TensorFlow/Keras</p>
+    <a href="https://www.kaggle.com/code/gautamsaxena703/facial-expression-recognition-project" target="_blank" class="github-link">Link</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-info">
+    <h3>Brain Tumor Detection</h3>
+    <p>CNN-based model for MRI scans achieving 97% accuracy.</p>
+    <p><strong>Technologies:</strong> Python, TensorFlow/Keras, OpenCV</p>
+    <a href="https://www.kaggle.com/code/gautamsaxena703/brain-tumor-detection" target="_blank" class="github-link">Link</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-info">
+    <h3>Stock Price Prediction</h3>
+    <p>LSTM model trained on Reliance stock data (2000–2025).</p>
+    <p><strong>Technologies:</strong> Python, LSTM, Pandas, Matplotlib</p>
+    <a href="https://www.kaggle.com/code/gautamsaxena703/stock-price-prediction" target="_blank" class="github-link">Link</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-info">
+    <h3>TaskShell</h3>
+    <p>Custom CLI tool combining Shell and Task Manager with process control.</p>
+    <p><strong>Technologies:</strong> C, Windows API, Multithreading</p>
+    <a href="https://github.com/GautamSaxena703/TaskShell-PBL-OS-.git" target="_blank" class="github-link">Link</a>
+  </div>
+</div>
+
+<div class="project-card">
+  <div class="project-info">
+    <h3>Compiler for a custom programming Language</h3>
+    <p>Implemented all 6 compiler phases to generate C code for my own programming language "Codepie" and also built the 
+      UI in react
+    </p>
+    <p><strong>Technologies:</strong> C++, React</p>
+    <a href="https://github.com/GautamSaxena703/Compiler-for-a-custom-programming-language.git" target="_blank" class="github-link">Link</a>
+  </div>
+</div>
+
+      <!-- ...repeat for at least 2 more projects... -->
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:gautamsaxena703@gmail.com">gautamsaxena703@gmail.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/gautam-saxena-9b3996286" target="_blank">https://www.linkedin.com/in/gautam-saxena-9b3996286</a></p>
+      <p>GitHub: <a href="https://github.com/GautamSaxena703" target="_blank">https://github.com/GautamSaxena703</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Gautam Saxena. All rights reserved.</p>
+  </footer>
+
+  <!-- Main JS and Section Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/scroll.js"></script>
+</body>
+</html>

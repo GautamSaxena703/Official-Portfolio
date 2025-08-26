@@ -1,0 +1,82 @@
+/* skills.css */
+/* Bluish-yellow skills section with colorful cards and icons */
+
+.skills-section {
+    background: linear-gradient(90deg, #e3f2fd 0%, #fffde7 100%);
+    border-radius: 18px;
+    box-shadow: 0 4px 32px rgba(25,118,210,0.07);
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+.skills-section h2 {
+    color: #2196f3;
+    margin-bottom: 24px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.skills-categories {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.skills-category {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 14px rgba(25,118,210,0.09);
+    padding: 22px 26px;
+    min-width: 200px;
+    max-width: 250px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.skills-category:hover {
+    box-shadow: 0 8px 32px rgba(25,118,210,0.13);
+    transform: translateY(-3px) scale(1.03);
+}
+
+.skills-category h3 {
+    color: #ffd600;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.skills-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills-category li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #1976d2;
+    font-weight: 600;
+}
+
+.skills-category li img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 4px;
+    background: #fffde7;
+    padding: 2px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .skills-categories {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+}
